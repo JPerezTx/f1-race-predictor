@@ -1,0 +1,480 @@
+Abbreviation,TeamName,GridPosition,Position,round
+VER,Red Bull,1.0,1.0,1
+PER,Red Bull,5.0,2.0,1
+SAI,Ferrari,4.0,3.0,1
+LEC,Ferrari,2.0,4.0,1
+RUS,Mercedes,3.0,5.0,1
+NOR,McLaren,7.0,6.0,1
+HAM,Mercedes,9.0,7.0,1
+PIA,McLaren,8.0,8.0,1
+ALO,Aston Martin,6.0,9.0,1
+STR,Aston Martin,12.0,10.0,1
+ZHO,Sauber,17.0,11.0,1
+MAG,Haas F1 Team,15.0,12.0,1
+RIC,RB F1 Team,14.0,13.0,1
+TSU,RB F1 Team,11.0,14.0,1
+ALB,Williams,13.0,15.0,1
+HUL,Haas F1 Team,10.0,16.0,1
+OCO,Alpine F1 Team,19.0,17.0,1
+GAS,Alpine F1 Team,20.0,18.0,1
+BOT,Sauber,16.0,19.0,1
+SAR,Williams,18.0,20.0,1
+VER,Red Bull,1.0,1.0,2
+PER,Red Bull,3.0,2.0,2
+LEC,Ferrari,2.0,3.0,2
+PIA,McLaren,5.0,4.0,2
+ALO,Aston Martin,4.0,5.0,2
+RUS,Mercedes,7.0,6.0,2
+BEA,Ferrari,11.0,7.0,2
+NOR,McLaren,6.0,8.0,2
+HAM,Mercedes,8.0,9.0,2
+HUL,Haas F1 Team,15.0,10.0,2
+ALB,Williams,12.0,11.0,2
+MAG,Haas F1 Team,13.0,12.0,2
+OCO,Alpine F1 Team,17.0,13.0,2
+SAR,Williams,19.0,14.0,2
+TSU,RB F1 Team,9.0,15.0,2
+RIC,RB F1 Team,14.0,16.0,2
+BOT,Sauber,16.0,17.0,2
+ZHO,Sauber,20.0,18.0,2
+STR,Aston Martin,10.0,19.0,2
+GAS,Alpine F1 Team,18.0,20.0,2
+SAI,Ferrari,2.0,1.0,3
+LEC,Ferrari,4.0,2.0,3
+NOR,McLaren,3.0,3.0,3
+PIA,McLaren,5.0,4.0,3
+PER,Red Bull,6.0,5.0,3
+STR,Aston Martin,9.0,6.0,3
+TSU,RB F1 Team,8.0,7.0,3
+ALO,Aston Martin,10.0,8.0,3
+HUL,Haas F1 Team,16.0,9.0,3
+MAG,Haas F1 Team,14.0,10.0,3
+ALB,Williams,12.0,11.0,3
+RIC,RB F1 Team,18.0,12.0,3
+GAS,Alpine F1 Team,17.0,13.0,3
+BOT,Sauber,13.0,14.0,3
+ZHO,Sauber,19.0,15.0,3
+OCO,Alpine F1 Team,15.0,16.0,3
+RUS,Mercedes,7.0,17.0,3
+HAM,Mercedes,11.0,18.0,3
+VER,Red Bull,1.0,19.0,3
+VER,Red Bull,1.0,1.0,4
+PER,Red Bull,2.0,2.0,4
+SAI,Ferrari,4.0,3.0,4
+LEC,Ferrari,8.0,4.0,4
+NOR,McLaren,3.0,5.0,4
+ALO,Aston Martin,5.0,6.0,4
+RUS,Mercedes,9.0,7.0,4
+PIA,McLaren,6.0,8.0,4
+HAM,Mercedes,7.0,9.0,4
+TSU,RB F1 Team,10.0,10.0,4
+HUL,Haas F1 Team,12.0,11.0,4
+STR,Aston Martin,16.0,12.0,4
+MAG,Haas F1 Team,18.0,13.0,4
+BOT,Sauber,13.0,14.0,4
+OCO,Alpine F1 Team,15.0,15.0,4
+GAS,Alpine F1 Team,17.0,16.0,4
+SAR,Williams,19.0,17.0,4
+ZHO,Sauber,20.0,18.0,4
+RIC,RB F1 Team,11.0,19.0,4
+ALB,Williams,14.0,20.0,4
+VER,Red Bull,1.0,1.0,5
+NOR,McLaren,4.0,2.0,5
+PER,Red Bull,2.0,3.0,5
+LEC,Ferrari,6.0,4.0,5
+SAI,Ferrari,7.0,5.0,5
+RUS,Mercedes,8.0,6.0,5
+ALO,Aston Martin,3.0,7.0,5
+PIA,McLaren,5.0,8.0,5
+HAM,Mercedes,18.0,9.0,5
+HUL,Haas F1 Team,9.0,10.0,5
+OCO,Alpine F1 Team,13.0,11.0,5
+ALB,Williams,14.0,12.0,5
+GAS,Alpine F1 Team,15.0,13.0,5
+ZHO,Sauber,16.0,14.0,5
+STR,Aston Martin,11.0,15.0,5
+MAG,Haas F1 Team,17.0,16.0,5
+SAR,Williams,20.0,17.0,5
+RIC,RB F1 Team,12.0,18.0,5
+TSU,RB F1 Team,19.0,19.0,5
+BOT,Sauber,10.0,20.0,5
+NOR,McLaren,5.0,1.0,6
+VER,Red Bull,1.0,2.0,6
+LEC,Ferrari,2.0,3.0,6
+PER,Red Bull,4.0,4.0,6
+SAI,Ferrari,3.0,5.0,6
+HAM,Mercedes,8.0,6.0,6
+TSU,RB F1 Team,10.0,7.0,6
+RUS,Mercedes,7.0,8.0,6
+ALO,Aston Martin,15.0,9.0,6
+OCO,Alpine F1 Team,13.0,10.0,6
+HUL,Haas F1 Team,9.0,11.0,6
+GAS,Alpine F1 Team,12.0,12.0,6
+PIA,McLaren,6.0,13.0,6
+ZHO,Sauber,19.0,14.0,6
+RIC,RB F1 Team,20.0,15.0,6
+BOT,Sauber,16.0,16.0,6
+STR,Aston Martin,11.0,17.0,6
+ALB,Williams,14.0,18.0,6
+MAG,Haas F1 Team,18.0,19.0,6
+SAR,Williams,17.0,20.0,6
+VER,Red Bull,1.0,1.0,7
+NOR,McLaren,2.0,2.0,7
+LEC,Ferrari,3.0,3.0,7
+PIA,McLaren,5.0,4.0,7
+SAI,Ferrari,4.0,5.0,7
+HAM,Mercedes,8.0,6.0,7
+RUS,Mercedes,6.0,7.0,7
+PER,Red Bull,11.0,8.0,7
+STR,Aston Martin,13.0,9.0,7
+TSU,RB F1 Team,7.0,10.0,7
+HUL,Haas F1 Team,10.0,11.0,7
+MAG,Haas F1 Team,18.0,12.0,7
+RIC,RB F1 Team,9.0,13.0,7
+OCO,Alpine F1 Team,12.0,14.0,7
+ZHO,Sauber,17.0,15.0,7
+GAS,Alpine F1 Team,15.0,16.0,7
+SAR,Williams,19.0,17.0,7
+BOT,Sauber,16.0,18.0,7
+ALO,Aston Martin,20.0,19.0,7
+ALB,Williams,14.0,20.0,7
+LEC,Ferrari,1.0,1.0,8
+PIA,McLaren,2.0,2.0,8
+SAI,Ferrari,3.0,3.0,8
+NOR,McLaren,4.0,4.0,8
+RUS,Mercedes,5.0,5.0,8
+VER,Red Bull,6.0,6.0,8
+HAM,Mercedes,7.0,7.0,8
+TSU,RB F1 Team,8.0,8.0,8
+ALB,Williams,9.0,9.0,8
+GAS,Alpine F1 Team,10.0,10.0,8
+ALO,Aston Martin,14.0,11.0,8
+RIC,RB F1 Team,12.0,12.0,8
+BOT,Sauber,17.0,13.0,8
+STR,Aston Martin,13.0,14.0,8
+SAR,Williams,15.0,15.0,8
+ZHO,Sauber,18.0,16.0,8
+OCO,Alpine F1 Team,11.0,17.0,8
+PER,Red Bull,16.0,18.0,8
+HUL,Haas F1 Team,19.0,19.0,8
+MAG,Haas F1 Team,20.0,20.0,8
+VER,Red Bull,2.0,1.0,9
+NOR,McLaren,3.0,2.0,9
+RUS,Mercedes,1.0,3.0,9
+HAM,Mercedes,7.0,4.0,9
+PIA,McLaren,4.0,5.0,9
+ALO,Aston Martin,6.0,6.0,9
+STR,Aston Martin,9.0,7.0,9
+RIC,RB F1 Team,5.0,8.0,9
+GAS,Alpine F1 Team,15.0,9.0,9
+OCO,Alpine F1 Team,18.0,10.0,9
+HUL,Haas F1 Team,17.0,11.0,9
+MAG,Haas F1 Team,14.0,12.0,9
+BOT,Sauber,19.0,13.0,9
+TSU,RB F1 Team,8.0,14.0,9
+ZHO,Sauber,20.0,15.0,9
+SAI,Ferrari,12.0,16.0,9
+ALB,Williams,10.0,17.0,9
+PER,Red Bull,16.0,18.0,9
+LEC,Ferrari,11.0,19.0,9
+SAR,Williams,13.0,20.0,9
+VER,Red Bull,2.0,1.0,10
+NOR,McLaren,1.0,2.0,10
+HAM,Mercedes,3.0,3.0,10
+RUS,Mercedes,4.0,4.0,10
+LEC,Ferrari,5.0,5.0,10
+SAI,Ferrari,6.0,6.0,10
+PIA,McLaren,9.0,7.0,10
+PER,Red Bull,11.0,8.0,10
+GAS,Alpine F1 Team,7.0,9.0,10
+OCO,Alpine F1 Team,8.0,10.0,10
+HUL,Haas F1 Team,13.0,11.0,10
+ALO,Aston Martin,10.0,12.0,10
+ZHO,Sauber,15.0,13.0,10
+STR,Aston Martin,14.0,14.0,10
+RIC,RB F1 Team,18.0,15.0,10
+BOT,Sauber,12.0,16.0,10
+MAG,Haas F1 Team,16.0,17.0,10
+ALB,Williams,20.0,18.0,10
+TSU,RB F1 Team,17.0,19.0,10
+SAR,Williams,19.0,20.0,10
+RUS,Mercedes,3.0,1.0,11
+PIA,McLaren,7.0,2.0,11
+SAI,Ferrari,4.0,3.0,11
+HAM,Mercedes,5.0,4.0,11
+VER,Red Bull,1.0,5.0,11
+HUL,Haas F1 Team,9.0,6.0,11
+PER,Red Bull,8.0,7.0,11
+MAG,Haas F1 Team,12.0,8.0,11
+RIC,RB F1 Team,11.0,9.0,11
+GAS,Alpine F1 Team,13.0,10.0,11
+LEC,Ferrari,6.0,11.0,11
+OCO,Alpine F1 Team,10.0,12.0,11
+STR,Aston Martin,17.0,13.0,11
+TSU,RB F1 Team,14.0,14.0,11
+ALB,Williams,16.0,15.0,11
+BOT,Sauber,18.0,16.0,11
+ZHO,Sauber,20.0,17.0,11
+ALO,Aston Martin,15.0,18.0,11
+SAR,Williams,19.0,19.0,11
+NOR,McLaren,2.0,20.0,11
+HAM,Mercedes,2.0,1.0,12
+VER,Red Bull,4.0,2.0,12
+NOR,McLaren,3.0,3.0,12
+PIA,McLaren,5.0,4.0,12
+SAI,Ferrari,7.0,5.0,12
+HUL,Haas F1 Team,6.0,6.0,12
+STR,Aston Martin,8.0,7.0,12
+ALO,Aston Martin,10.0,8.0,12
+ALB,Williams,9.0,9.0,12
+TSU,RB F1 Team,13.0,10.0,12
+SAR,Williams,12.0,11.0,12
+MAG,Haas F1 Team,17.0,12.0,12
+RIC,RB F1 Team,15.0,13.0,12
+LEC,Ferrari,11.0,14.0,12
+BOT,Sauber,16.0,15.0,12
+OCO,Alpine F1 Team,18.0,16.0,12
+PER,Red Bull,20.0,17.0,12
+ZHO,Sauber,14.0,18.0,12
+RUS,Mercedes,1.0,19.0,12
+GAS,Alpine F1 Team,19.0,20.0,12
+PIA,McLaren,2.0,1.0,13
+NOR,McLaren,1.0,2.0,13
+HAM,Mercedes,5.0,3.0,13
+LEC,Ferrari,6.0,4.0,13
+VER,Red Bull,3.0,5.0,13
+SAI,Ferrari,4.0,6.0,13
+PER,Red Bull,16.0,7.0,13
+RUS,Mercedes,17.0,8.0,13
+TSU,RB F1 Team,10.0,9.0,13
+STR,Aston Martin,8.0,10.0,13
+ALO,Aston Martin,7.0,11.0,13
+RIC,RB F1 Team,9.0,12.0,13
+HUL,Haas F1 Team,11.0,13.0,13
+ALB,Williams,13.0,14.0,13
+MAG,Haas F1 Team,15.0,15.0,13
+BOT,Sauber,12.0,16.0,13
+SAR,Williams,14.0,17.0,13
+OCO,Alpine F1 Team,19.0,18.0,13
+ZHO,Sauber,18.0,19.0,13
+GAS,Alpine F1 Team,20.0,20.0,13
+HAM,Mercedes,3.0,1.0,14
+PIA,McLaren,5.0,2.0,14
+LEC,Ferrari,1.0,3.0,14
+VER,Red Bull,11.0,4.0,14
+NOR,McLaren,4.0,5.0,14
+SAI,Ferrari,7.0,6.0,14
+PER,Red Bull,2.0,7.0,14
+ALO,Aston Martin,8.0,8.0,14
+OCO,Alpine F1 Team,9.0,9.0,14
+RIC,RB F1 Team,13.0,10.0,14
+STR,Aston Martin,15.0,11.0,14
+ALB,Williams,10.0,12.0,14
+GAS,Alpine F1 Team,12.0,13.0,14
+MAG,Haas F1 Team,17.0,14.0,14
+BOT,Sauber,14.0,15.0,14
+TSU,RB F1 Team,20.0,16.0,14
+SAR,Williams,18.0,17.0,14
+HUL,Haas F1 Team,16.0,18.0,14
+ZHO,Sauber,19.0,19.0,14
+RUS,Mercedes,6.0,20.0,14
+NOR,McLaren,1.0,1.0,15
+VER,Red Bull,2.0,2.0,15
+LEC,Ferrari,6.0,3.0,15
+PIA,McLaren,3.0,4.0,15
+SAI,Ferrari,10.0,5.0,15
+PER,Red Bull,5.0,6.0,15
+RUS,Mercedes,4.0,7.0,15
+HAM,Mercedes,14.0,8.0,15
+GAS,Alpine F1 Team,9.0,9.0,15
+ALO,Aston Martin,7.0,10.0,15
+HUL,Haas F1 Team,12.0,11.0,15
+RIC,RB F1 Team,13.0,12.0,15
+STR,Aston Martin,8.0,13.0,15
+ALB,Williams,19.0,14.0,15
+OCO,Alpine F1 Team,15.0,15.0,15
+SAR,Williams,18.0,16.0,15
+TSU,RB F1 Team,11.0,17.0,15
+MAG,Haas F1 Team,20.0,18.0,15
+BOT,Sauber,16.0,19.0,15
+ZHO,Sauber,17.0,20.0,15
+LEC,Ferrari,4.0,1.0,16
+PIA,McLaren,2.0,2.0,16
+NOR,McLaren,1.0,3.0,16
+SAI,Ferrari,5.0,4.0,16
+HAM,Mercedes,6.0,5.0,16
+VER,Red Bull,7.0,6.0,16
+RUS,Mercedes,3.0,7.0,16
+PER,Red Bull,8.0,8.0,16
+ALB,Williams,9.0,9.0,16
+MAG,Haas F1 Team,13.0,10.0,16
+ALO,Aston Martin,11.0,11.0,16
+COL,Williams,18.0,12.0,16
+RIC,RB F1 Team,12.0,13.0,16
+OCO,Alpine F1 Team,15.0,14.0,16
+GAS,Alpine F1 Team,14.0,15.0,16
+BOT,Sauber,19.0,16.0,16
+HUL,Haas F1 Team,10.0,17.0,16
+ZHO,Sauber,20.0,18.0,16
+STR,Aston Martin,17.0,19.0,16
+TSU,RB F1 Team,16.0,20.0,16
+PIA,McLaren,2.0,1.0,17
+LEC,Ferrari,1.0,2.0,17
+RUS,Mercedes,5.0,3.0,17
+NOR,McLaren,15.0,4.0,17
+VER,Red Bull,6.0,5.0,17
+ALO,Aston Martin,7.0,6.0,17
+ALB,Williams,9.0,7.0,17
+COL,Williams,8.0,8.0,17
+HAM,Mercedes,19.0,9.0,17
+BEA,Haas F1 Team,10.0,10.0,17
+HUL,Haas F1 Team,12.0,11.0,17
+GAS,Alpine F1 Team,18.0,12.0,17
+RIC,RB F1 Team,14.0,13.0,17
+ZHO,Sauber,17.0,14.0,17
+OCO,Alpine F1 Team,20.0,15.0,17
+BOT,Sauber,16.0,16.0,17
+PER,Red Bull,4.0,17.0,17
+SAI,Ferrari,3.0,18.0,17
+STR,Aston Martin,13.0,19.0,17
+TSU,RB F1 Team,11.0,20.0,17
+NOR,McLaren,1.0,1.0,18
+VER,Red Bull,2.0,2.0,18
+PIA,McLaren,5.0,3.0,18
+RUS,Mercedes,4.0,4.0,18
+LEC,Ferrari,9.0,5.0,18
+HAM,Mercedes,3.0,6.0,18
+SAI,Ferrari,10.0,7.0,18
+ALO,Aston Martin,7.0,8.0,18
+HUL,Haas F1 Team,6.0,9.0,18
+PER,Red Bull,13.0,10.0,18
+COL,Williams,12.0,11.0,18
+TSU,RB F1 Team,8.0,12.0,18
+OCO,Alpine F1 Team,15.0,13.0,18
+STR,Aston Martin,17.0,14.0,18
+ZHO,Sauber,20.0,15.0,18
+BOT,Sauber,19.0,16.0,18
+GAS,Alpine F1 Team,18.0,17.0,18
+RIC,RB F1 Team,16.0,18.0,18
+MAG,Haas F1 Team,14.0,19.0,18
+ALB,Williams,11.0,20.0,18
+LEC,Ferrari,4.0,1.0,19
+SAI,Ferrari,3.0,2.0,19
+VER,Red Bull,2.0,3.0,19
+NOR,McLaren,1.0,4.0,19
+PIA,McLaren,5.0,5.0,19
+RUS,Mercedes,20.0,6.0,19
+PER,Red Bull,9.0,7.0,19
+HUL,Haas F1 Team,11.0,8.0,19
+LAW,RB F1 Team,19.0,9.0,19
+COL,Williams,15.0,10.0,19
+MAG,Haas F1 Team,8.0,11.0,19
+GAS,Alpine F1 Team,6.0,12.0,19
+ALO,Aston Martin,7.0,13.0,19
+TSU,RB F1 Team,10.0,14.0,19
+STR,Aston Martin,13.0,15.0,19
+ALB,Williams,14.0,16.0,19
+BOT,Sauber,16.0,17.0,19
+OCO,Alpine F1 Team,12.0,18.0,19
+ZHO,Sauber,18.0,19.0,19
+HAM,Mercedes,17.0,20.0,19
+SAI,Ferrari,1.0,1.0,20
+NOR,McLaren,3.0,2.0,20
+LEC,Ferrari,4.0,3.0,20
+HAM,Mercedes,6.0,4.0,20
+RUS,Mercedes,5.0,5.0,20
+VER,Red Bull,2.0,6.0,20
+MAG,Haas F1 Team,7.0,7.0,20
+PIA,McLaren,17.0,8.0,20
+HUL,Haas F1 Team,10.0,9.0,20
+GAS,Alpine F1 Team,8.0,10.0,20
+STR,Aston Martin,14.0,11.0,20
+COL,Williams,16.0,12.0,20
+OCO,Alpine F1 Team,0.0,13.0,20
+BOT,Sauber,15.0,14.0,20
+ZHO,Sauber,19.0,15.0,20
+LAW,RB F1 Team,12.0,16.0,20
+PER,Red Bull,18.0,17.0,20
+ALO,Aston Martin,13.0,18.0,20
+ALB,Williams,9.0,19.0,20
+TSU,RB F1 Team,11.0,20.0,20
+VER,Red Bull,17.0,1.0,21
+OCO,Alpine F1 Team,4.0,2.0,21
+GAS,Alpine F1 Team,13.0,3.0,21
+RUS,Mercedes,2.0,4.0,21
+LEC,Ferrari,6.0,5.0,21
+NOR,McLaren,1.0,6.0,21
+TSU,RB F1 Team,3.0,7.0,21
+PIA,McLaren,8.0,8.0,21
+LAW,RB F1 Team,5.0,9.0,21
+HAM,Mercedes,14.0,10.0,21
+PER,Red Bull,12.0,11.0,21
+BEA,Haas F1 Team,15.0,12.0,21
+BOT,Sauber,11.0,13.0,21
+ALO,Aston Martin,9.0,14.0,21
+ZHO,Sauber,19.0,15.0,21
+SAI,Ferrari,20.0,16.0,21
+COL,Williams,16.0,17.0,21
+ALB,Williams,7.0,18.0,21
+STR,Aston Martin,10.0,19.0,21
+HUL,Haas F1 Team,18.0,20.0,21
+RUS,Mercedes,1.0,1.0,22
+HAM,Mercedes,10.0,2.0,22
+SAI,Ferrari,2.0,3.0,22
+LEC,Ferrari,4.0,4.0,22
+VER,Red Bull,5.0,5.0,22
+NOR,McLaren,6.0,6.0,22
+PIA,McLaren,8.0,7.0,22
+HUL,Haas F1 Team,9.0,8.0,22
+TSU,RB F1 Team,7.0,9.0,22
+PER,Red Bull,15.0,10.0,22
+ALO,Aston Martin,16.0,11.0,22
+MAG,Haas F1 Team,12.0,12.0,22
+ZHO,Sauber,13.0,13.0,22
+COL,Williams,20.0,14.0,22
+STR,Aston Martin,18.0,15.0,22
+LAW,RB F1 Team,14.0,16.0,22
+OCO,Alpine F1 Team,11.0,17.0,22
+BOT,Sauber,19.0,18.0,22
+ALB,Williams,17.0,19.0,22
+GAS,Alpine F1 Team,3.0,20.0,22
+VER,Red Bull,2.0,1.0,23
+LEC,Ferrari,5.0,2.0,23
+PIA,McLaren,4.0,3.0,23
+RUS,Mercedes,1.0,4.0,23
+GAS,Alpine F1 Team,11.0,5.0,23
+SAI,Ferrari,7.0,6.0,23
+ALO,Aston Martin,8.0,7.0,23
+ZHO,Sauber,12.0,8.0,23
+MAG,Haas F1 Team,10.0,9.0,23
+NOR,McLaren,3.0,10.0,23
+BOT,Sauber,13.0,11.0,23
+HAM,Mercedes,6.0,12.0,23
+TSU,RB F1 Team,14.0,13.0,23
+LAW,RB F1 Team,17.0,14.0,23
+ALB,Williams,16.0,15.0,23
+HUL,Haas F1 Team,18.0,16.0,23
+PER,Red Bull,9.0,17.0,23
+STR,Aston Martin,15.0,18.0,23
+COL,Williams,19.0,19.0,23
+OCO,Alpine F1 Team,20.0,20.0,23
+NOR,McLaren,1.0,1.0,24
+SAI,Ferrari,3.0,2.0,24
+LEC,Ferrari,19.0,3.0,24
+HAM,Mercedes,16.0,4.0,24
+RUS,Mercedes,6.0,5.0,24
+VER,Red Bull,4.0,6.0,24
+GAS,Alpine F1 Team,5.0,7.0,24
+HUL,Haas F1 Team,7.0,8.0,24
+ALO,Aston Martin,8.0,9.0,24
+PIA,McLaren,2.0,10.0,24
+ALB,Williams,18.0,11.0,24
+TSU,RB F1 Team,11.0,12.0,24
+ZHO,Sauber,15.0,13.0,24
+STR,Aston Martin,13.0,14.0,24
+DOO,Alpine F1 Team,17.0,15.0,24
+MAG,Haas F1 Team,14.0,16.0,24
+LAW,RB F1 Team,12.0,17.0,24
+BOT,Sauber,9.0,18.0,24
+COL,Williams,20.0,19.0,24
+PER,Red Bull,10.0,20.0,24
